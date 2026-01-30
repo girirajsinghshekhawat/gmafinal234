@@ -1,0 +1,22 @@
+{
+  "name": "givemeassignment-website",
+  "version": "1.0.0",
+  "description": "Assignment help service website - static HTML/CSS/JS",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx http-server -p 8000 -o",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "assignment-help",
+    "education",
+    "academic-writing",
+    "static-website"
+  ],
+  "author": "GiveMeAssignment",
+  "license": "UNLICENSED",
+  "private": true,
+  "devDependencies": {},
+  "dependencies": {}
+}
